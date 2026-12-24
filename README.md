@@ -1,16 +1,29 @@
-## Hi there 👋
+# Morning, I'm Nicky-Shaw63 🔐
 
-<!--
-**Nicky-Shaw63/Nicky-Shaw63** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hobbyist developer · Python & FastAPI
 
-Here are some ideas to get you started:
+> Hello world! Automating everything · Kotlin · kernel hacking 🔧 🌿
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Things I'm into
+
+- side projects
+- clean code
+
+### Quick intro
+
+- 🌱 Learning Mandarin and Bulgarian
+- 💬 Ask me about performance
+- 🎯 Interested in side projects and clean code
+- 📍 Based in Romania
+
+### Things I build with
+
+- `Swift`
+- `Perl`
+- `JavaScript & React`
+- `OCaml`
+- `Python, Go & Rust`
+- `Python & Flask`
+- `Go`
+
+_Thanks for reading — feel free to look around._
